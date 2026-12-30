@@ -22,7 +22,7 @@ export const PHASES: Record<Phase, PhaseInfo> = {
   1: {
     name: 'Apprentissage',
     weeks: 2,
-    criterion: 'À la porte, l’épaule reste en arrière jusqu’au bout, aux deux angles. Le Y passe à 2 × 8 sans hausser les épaules. Au cossack, le talon reste au sol à chaque descente. Filme un squat de profil : il te servira de repère.',
+    criterion: 'À la porte, l’épaule reste en arrière jusqu’au bout, aux deux angles. Le Y passe à 2 × 8 sans hausser les épaules. Au cossack, pieds droit devant et talon au sol à chaque descente. Filme un squat de profil : il te servira de repère.',
     goal: 5,
     what: 'Le geste d’abord, sans charge.',
   },

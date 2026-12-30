@@ -4,8 +4,8 @@ Séances de mobilité guidées, 15 minutes au plus, explications comprises. Char
 
 | Séance | Exercices | Premières fois | Ensuite |
 | --- | --- | --- | --- |
-| Complète | les 5 épaules, puis les 3 hanches | 13 min 41 s | 11 min 53 s |
-| Hanches seules | bascule 90/90, grenouille, cossack squat | 4 min 00 s | 3 min 14 s |
+| Complète | les 5 épaules, puis les 3 hanches | 13 min 44 s | 11 min 53 s |
+| Hanches seules | bascule 90/90, grenouille, cossack squat | 4 min 03 s | 3 min 14 s |
 | Épaules seules | porte à 90° et 150°, Y à plat ventre | 6 min 56 s | 6 min 23 s |
 
 ## Ce qu'il y a dedans
