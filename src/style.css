@@ -1267,3 +1267,15 @@ ul {
     font-size: 72px;
   }
 }
+/* iPhone SE : avec une note sous le titre, le schéma cède la place au chrono. */
+@media (max-height: 600px) {
+  .player:has(.note) .illus svg {
+    max-height: 20dvh;
+  }
+  .player .note {
+    padding: var(--space-2) var(--space-3);
+  }
+  .player:has(.note) .time {
+    font-size: 64px;
+  }
+}

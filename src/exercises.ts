@@ -252,8 +252,8 @@ export const EXERCISES: Record<string, Exercise> = {
     progress: 'Support, puis sans support, puis 2 à 4 kg contre la poitrine. Sans charge ajoutée, 55 études réunies ne montrent pas de gain net d’amplitude.',
     sources: ['alizadeh2023', 'afonso2021', 'delmore2014'],
     doses: {
-      1: { kind: 'alternate', reps: 4, hold: 4, move: 3, holdLabel: 'Descends', moveLabel: 'Remonte', note: 'Tiens un support devant toi : chaise lourde, table ou montant de porte.' },
-      2: { kind: 'alternate', reps: 4, hold: 4, move: 3, holdLabel: 'Descends', moveLabel: 'Remonte', note: 'Sans support. Quand 4 par côté est propre, tiens 2 à 4 kg contre la poitrine.' },
+      1: { kind: 'alternate', reps: 4, hold: 4, move: 3, holdLabel: 'Descends', moveLabel: 'Remonte', note: 'Mains sur un support stable devant toi.' },
+      2: { kind: 'alternate', reps: 4, hold: 4, move: 3, holdLabel: 'Descends', moveLabel: 'Remonte', note: 'Sans support, puis avec 2 à 4 kg.' },
     },
   },
 };
