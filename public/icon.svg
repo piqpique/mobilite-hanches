@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Mobilité">
+<rect width="32" height="32" rx="3" fill="#113A43"/>
+<circle cx="16" cy="7.4" r="3.2" fill="#F0EDE4"/>
+<path d="M6 12.6V18.4M26 12.6V18.4M6 15.5H26M9 21.6V27.4M23 21.6V27.4M9 24.5H23" stroke="#E08A2E" stroke-width="2" fill="none"/>
+<circle cx="16" cy="15.5" r="2.4" fill="#E08A2E"/><circle cx="16" cy="24.5" r="2.4" fill="#E08A2E"/>
+</svg>
